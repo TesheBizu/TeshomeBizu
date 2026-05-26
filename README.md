@@ -1,5 +1,11 @@
-# Hi there, I'm Teshome Bizuayehu 👋
+## Hi there, I'm Teshome Bizuayehu 👋
 ### An Information Systems Student & Software Developer from Ethiopia
+---
+## About Me
+##### ⚡ Developer | Learner | Tech Enthusiast  
+##### 📱 Building mobile and web projects with modern tools  
+##### 🎯 Focused on growth, creativity, and clean code  
+##### 🚀 Turning ideas into real projects
 ---
 ### 🧰 Tech Stack & Tools
 #### 🌐 Frontend & web
@@ -11,7 +17,14 @@
 
 #### 🛠 Backend & Database
 ![MySQL](https://img.shields.io/badge/MySQL-%2300A0DD?style=for-the-badge&logo=mysql&logoColor=white&labelColor=blue)
+---
 ####   Tools & DevOps
 ![GIT](https://img.shields.io/badge/GIT-red?style=for-the-badge&logo=git&logoColor=white)
 ![Github](https://img.shields.io/badge/Github-black?style=for-the-badge&logo=github&logoColor=white)
 ![Vercel](https://img.shields.io/badge/Vercel-%239F00FF?style=for-the-badge&logo=vercel&logoColor=white)
+
+---
+### Want to Reach?
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/teshome-bizuayehu)
+[![Gmail](https://img.shields.io/badge/GMAIL-red?style=for-the-badge&logo=gmail&logoColor=white)](https://teshelin7@gmail.com)
+
