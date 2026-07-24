@@ -17,6 +17,8 @@
 
 ### 🛠 Backend & Database
 ![MySQL](https://img.shields.io/badge/MySQL-%2300A0DD?style=for-the-badge&logo=mysql&logoColor=white&labelColor=blue)
+![MongoDB](https://img.shields.io/badge/MongoDB-%2355FF33?style=for-the-badge&logo=mongodb&logoColor=green&labelColor=white)
+
 ---
 ###   Tools & DevOps
 ![GIT](https://img.shields.io/badge/GIT-red?style=for-the-badge&logo=git&logoColor=white)
